@@ -7,7 +7,5 @@ bgm.hをincludeしてぇ
 bgm("音楽ファイル.wav");
 でうごくよぉ
 ただしaplayが動く前提なので
-'''sh
 sudo apt install <dev name>
-'''
 が必要かもぉ?
